@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>延世・韓国語戦略 | iRoa韓国語コーチング</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        yonsei: {
+                            DEFAULT: '#003876', // Yonsei Blue
+                            light: '#1A5494',
+                            dark: '#001B3A',
+                        },
+                        accent: {
+                            DEFAULT: '#C5A059', // Gold-ish accent
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans JP"', 'sans-serif'],
+                        serif: ['"Noto Serif JP"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Smooth scrolling */
+        html { scroll-behavior: smooth; }
+        /* Animation utility */
+        .fade-in-up { animation: fadeInUp 0.8s ease-out forwards; opacity: 0; transform: translateY(20px); }
+        @keyframes fadeInUp { to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-gray-50 leading-relaxed">
+
+    <!-- Navbar -->
+    <nav class="bg-white/90 backdrop-blur-md fixed w-full z-50 border-b border-gray-100">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <!-- Site Name Changed -->
+                <div class="font-bold text-xl text-yonsei tracking-tight">iRoa韓国語コーチング</div>
+                <div class="hidden md:flex space-x-8 text-sm font-medium text-gray-600">
+                    <a href="#about" class="hover:text-yonsei transition">理念</a>
+                    <a href="#service" class="hover:text-yonsei transition">サービス</a>
+                    <a href="#profile" class="hover:text-yonsei transition">講師紹介</a>
+                </div>
+                <!-- LINE Button Disabled -->
+                <a href="javascript:void(0)" class="bg-gray-400 text-white px-4 py-2 rounded-full text-sm font-bold cursor-not-allowed">
+                    公式line準備中
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative bg-yonsei-dark text-white min-h-screen flex items-center justify-center overflow-hidden">
+        <!-- Background Overlay (Optional Image) -->
+        <div class="absolute inset-0 opacity-20 bg-[url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80')] bg-cover bg-center"></div>
+        
+        <div class="relative z-10 max-w-4xl mx-auto px-4 text-center fade-in-up">
+            <p class="text-accent font-bold tracking-widest mb-4 text-sm md:text-base uppercase">Turning Passion into Strategy</p>
+            <h1 class="text-4xl md:text-6xl font-black mb-6 leading-tight font-serif">
+                韓国語を<br>
+                "趣味"から"武器"<br>
+                に変える。
+            </h1>
+            <p class="text-gray-300 mb-10 text-sm md:text-lg max-w-2xl mx-auto font-medium leading-relaxed">
+                大学の講義やビジネス現場で「通用する」<br class="hidden md:block">
+                ハイレベルな韓国語力と戦略を身につけるコーチング。
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#service" class="bg-white text-yonsei px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition shadow-lg w-full md:w-auto">
+                    サービス一覧を見る
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Value Proposition -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-5xl mx-auto px-4">
+            
+            <!-- Step 1: Question & Patterns -->
+            <div class="text-center mb-12">
+                <p class="text-xl font-bold text-gray-800 mb-8">あなたは本当に韓国語を話せますか？</p>
+                
+                <div class="grid md:grid-cols-3 gap-4 text-left mb-12">
+                    <div class="bg-gray-50 p-6 rounded-xl border border-gray-200">
+                        <span class="bg-gray-200 text-gray-600 text-xs font-bold px-2 py-1 rounded mb-2 inline-block">A</span>
+                        <h3 class="font-bold text-lg mb-2">趣味・推し活</h3>
+                        <p class="text-sm text-gray-600">ドラマやK-POPが好き。ハングルは読めるし、簡単な旅行会話ならなんとなく分かる。</p>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-xl border border-gray-200">
+                        <span class="bg-gray-200 text-gray-600 text-xs font-bold px-2 py-1 rounded mb-2 inline-block">B</span>
+                        <h3 class="font-bold text-lg mb-2">資格・試験対策</h3>
+                        <p class="text-sm text-gray-600">TOPIKなどの資格試験の勉強中。単語や文法とうの知識はある程度あるが、流暢には話せない。</p>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-xl border border-gray-200">
+                        <span class="bg-gray-200 text-gray-600 text-xs font-bold px-2 py-1 rounded mb-2 inline-block">C</span>
+                        <h3 class="font-bold text-lg mb-2">TOPIK 6級・日常会話</h3>
+                        <p class="text-sm text-gray-600">TOPIK6級を保有し、日常会話では困らない程度。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 3: My Standard (Solution) with Integrated Challenge -->
+            <div class="text-center mb-16 fade-in-up">
+                <div class="inline-block border-b-4 border-yonsei pb-2 mb-8">
+                    <h4 class="text-2xl md:text-3xl font-bold text-yonsei">私が考える「韓国語が話せる」という基準</h4>
+                </div>
+
+                <div class="max-w-3xl mx-auto bg-gray-50 p-8 rounded-xl border-l-4 border-red-500 text-left shadow-sm">
+                    <p class="text-lg font-bold text-gray-800 mb-4">
+                        3ヶ月で韓国語は話せるようになる<br><br>
+                        よくある謳い文句ですが、<br>
+                        私はあまり好きではありません。
+                    </p>
+                    <p class="text-gray-700 text-sm leading-relaxed mb-4">
+                        もちろん伸ばすことはできますが、本当の意味で「話せる」レベルには到達できないと思います。<br>
+                        私が考える「話せる」とは、<strong>韓国語で思考し、韓国で韓国人と対等に渡り合えるレベル</strong>に到達することです。
+                        外国人の中での比較優位ではありません。韓国では韓国語ができてスタートラインです。
+                    </p>
+                    <p class="text-red-700 font-bold text-sm">
+                        韓国人と渡り合い、深いコミュニケーションが取れなければ、それは「通じる」韓国語ではなく、韓国で外国人として「お客様扱い」を受けているだけです。
+                    </p>
+                </div>
+
+                <!-- Bridge Section -->
+                <div class="mt-16 max-w-3xl mx-auto text-left fade-in-up">
+                    <h3 class="text-xl md:text-2xl font-black text-gray-900 mb-6 leading-tight">
+                        では、どうすればその「壁」を<br>突破できるのか？
+                    </h3>
+                    <p class="text-gray-700 leading-relaxed mb-6 text-lg font-medium">
+                        結論から言います。ただ「韓国語」だけを勉強していても不可能です。<br>
+                        ネイティブが長年の経験で培った感覚に、正面から挑んでも勝ち目はありません。<br>
+                        だからこそ、彼らが無意識に行っていることを、私
+                    </p>たちは<strong>「論理」</strong>と<strong>「効率」</strong>でハックしていく必要があります。
+                </div>
+            </div>
+
+            <!-- Value Title -->
+            <div class="text-center mb-10">
+                <p class="text-yonsei font-bold tracking-widest uppercase text-sm mb-2">Our Value</p>
+                <h3 class="text-2xl md:text-3xl font-bold text-gray-900">私たちが届ける価値</h3>
+            </div>
+
+            <!-- Changed grid to 2 columns and centered -->
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <!-- Card 1 -->
+                <div class="p-8 border border-gray-100 rounded-2xl shadow-sm hover:shadow-md transition bg-white">
+                    <div class="w-12 h-12 bg-blue-50 text-yonsei rounded-xl flex items-center justify-center text-2xl mb-6 font-bold">01</div>
+                    <h3 class="text-xl font-bold mb-3">Standard (基準)</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">
+                        目指すのは、真に「通じる」韓国語。<br>
+                        外国人というフィルターを捨て、高度な韓国語力を習得。現地で対等に渡り合い、信頼される実力を目指します。
+                    </p>
+                </div>
+                <!-- Card 2 -->
+                <div class="p-8 border border-gray-100 rounded-2xl shadow-sm hover:shadow-md transition bg-white">
+                    <div class="w-12 h-12 bg-blue-50 text-yonsei rounded-xl flex items-center justify-center text-2xl mb-6 font-bold">02</div>
+                    <h3 class="text-xl font-bold mb-3">Efficiency (効率)</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">
+                        根性論は捨ててください。<br>
+                        脳科学や学習理論を駆使したアプローチを実践。さらに、韓国語以外の部分でも現地で必要な要素を包括的にサポートします。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="service" class="py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-yonsei mb-4">Service & Price</h2>
+                <p class="text-gray-600">本気度に合わせて選べるプラン</p>
+            </div>
+
+            <!-- Changed grid to accomodate 4 items -->
+            <div class="grid md:grid-cols-2 xl:grid-cols-4 gap-6 items-start">
+                
+                <!-- Plan 0: Free Consultation (New) -->
+                <div class="bg-white rounded-2xl shadow-sm p-6 border border-gray-100 h-full">
+                    <span class="bg-gray-100 text-gray-600 text-xs font-bold px-3 py-1 rounded-full">まずはこちら</span>
+                    <h3 class="text-lg font-bold mt-4 mb-2">事前相談</h3>
+                    <div class="mb-4">
+                        <span class="text-3xl font-bold text-gray-900">無料<span class="text-sm font-normal text-gray-500"> / 30分程度</span></span>
+                    </div>
+                    
+                    <p class="text-xs text-gray-500 mb-6 leading-relaxed">
+                        コーチング受講前のミスマッチを防ぐための相談会。<br>
+                        現状の悩みをお聞きし、最適なプランをご提案します。
+                    </p>
+
+                    <ul class="space-y-3 text-sm text-gray-600 mb-8">
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✔</span>現状の学習ヒアリング</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✔</span>最適な学習法のアドバイス</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✔</span>無理な勧誘は一切なし</li>
+                    </ul>
+                    <div class="block w-full py-3 border border-gray-300 text-gray-500 text-center font-bold rounded-lg bg-gray-50">インスタからDMをお送りください</div>
+                </div>
+
+                <!-- Plan 1: Coaching -->
+                <div class="bg-white rounded-2xl shadow-xl p-6 border-2 border-yonsei relative transform xl:-translate-y-4 h-full">
+                    <div class="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full text-center">
+                        <span class="bg-accent text-white text-xs font-bold px-4 py-1 rounded-full shadow-md">モニター募集</span>
+                    </div>
+                    <span class="bg-blue-100 text-yonsei text-xs font-bold px-3 py-1 rounded-full">伴走サポート</span>
+                    <h3 class="text-lg font-bold mt-4 mb-2">コーチング</h3>
+                    <div class="mb-4">
+                        <span class="block text-gray-400 text-xs line-through">¥15,000</span>
+                        <span class="text-2xl font-bold text-red-600">¥3,000<span class="text-sm font-normal text-gray-500"> / 月</span></span>
+                    </div>
+                    
+                    <div class="text-xs text-gray-500 mb-4 space-y-1 bg-gray-100 p-2 rounded">
+                        <p>※最低3ヵ月推奨・月額支払い型</p>
+                        <p>※いつでも解約可能</p>
+                    </div>
+
+                    <ul class="space-y-3 text-sm text-gray-600 mb-6">
+                        <li class="flex items-start"><span class="text-green-500 mr-2 mt-1">✔</span><strong>LINE質問し放題</strong><br><span class="text-xs">学習の疑問を24時間以内に解消</span></li>
+                        <li class="flex items-start"><span class="text-green-500 mr-2 mt-1">✔</span><strong>週1回の電話(1時間程度)</strong><br><span class="text-xs">質問や計画の相談・学習管理</span></li>
+                        <li class="flex items-start"><span class="text-green-500 mr-2 mt-1">✔</span><strong>個別カリキュラム作成</strong><br><span class="text-xs">目標に合わせた学習計画</span></li>
+                    </ul>
+                    <a href="https://buy.stripe.com/your-link" class="block w-full py-3 bg-yonsei text-white text-center font-bold rounded-lg hover:bg-yonsei-light transition shadow-lg text-sm">
+                        モニターに応募する (3名限定)
+                    </a>
+                </div>
+
+                <!-- Plan 2: Note -->
+                <div class="bg-white rounded-2xl shadow-sm p-6 border border-gray-100 h-full">
+                    <span class="bg-gray-100 text-gray-600 text-xs font-bold px-3 py-1 rounded-full">自習用</span>
+                    <h3 class="text-lg font-bold mt-4 mb-2">エージェントなしで<br>韓国の大学に出願する方法</h3>
+                    <p class="text-2xl font-bold text-gray-900 mb-6">¥1,980<span class="text-sm font-normal text-gray-500"> / 冊</span></p>
+                    <ul class="space-y-3 text-sm text-gray-600 mb-8">
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✔</span>100%実体験ベースの出願記録</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✔</span>提出書類・アポスティーユ詳細</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✔</span>実際の出願スケジュール公開</li>
+                    </ul>
+                    <!-- Button Changed to Disabled State -->
+                    <a href="javascript:void(0)" class="block w-full py-3 border border-gray-300 text-gray-400 text-center font-bold rounded-lg bg-gray-50 cursor-not-allowed">準備中</a>
+                </div>
+
+                <!-- Plan 3: Community -->
+                <div class="bg-white rounded-2xl shadow-sm p-6 border border-gray-100 h-full">
+                    <span class="bg-gray-100 text-gray-600 text-xs font-bold px-3 py-1 rounded-full">コミュニティ</span>
+                    <h3 class="text-lg font-bold mt-4 mb-2">韓国語ラウンジ</h3>
+                    <p class="text-2xl font-bold text-gray-900 mb-6">¥980<span class="text-sm font-normal text-gray-500"> / 月</span></p>
+                    <ul class="space-y-3 text-sm text-gray-600 mb-8">
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✔</span>限定コラム配信 (週1)</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✔</span>Zoom交流会 (月1)</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✔</span>メンバー限定Discord参加</li>
+                    </ul>
+                    <!-- Button Changed to Disabled State -->
+                    <a href="javascript:void(0)" class="block w-full py-3 border border-gray-300 text-gray-400 text-center font-bold rounded-lg bg-gray-50 cursor-not-allowed">準備中</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile -->
+    <section id="profile" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="w-full md:w-1/3">
+                    <div class="aspect-[3/4] bg-gray-200 rounded-2xl relative overflow-hidden">
+                        <!-- 写真を image.png に変更 -->
+                        <img src="./image.png" alt="Profile" class="absolute inset-0 w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-yonsei to-transparent opacity-60"></div>
+                        <div class="absolute bottom-4 left-4 text-white">
+                            <p class="text-xs font-bold opacity-80">Coach</p>
+                            <p class="font-bold text-xl">iRoa</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full md:w-2/3">
+                    <h2 class="text-2xl font-bold text-yonsei mb-4">Profile</h2>
+                    <p class="text-lg font-bold mb-6">延世大学 正規留学 (経営学科)</p>
+                    
+                    <!-- 実績リスト -->
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start">
+                            <span class="text-accent mr-3 font-bold">✔</span>
+                            <span class="text-gray-700 font-medium">独学でTOPIK6級合格</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-accent mr-3 font-bold">✔</span>
+                            <span class="text-gray-700 font-medium">エージェントを使わず出願</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-accent mr-3 font-bold">✔</span>
+                            <span class="text-gray-700 font-medium">延世・西江大学に正規合格 <span class="text-xs text-gray-500 ml-1">(出願校すべて合格)</span></span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-accent mr-3 font-bold">✔</span>
+                            <span class="text-gray-700 font-medium">成績優秀奨学金 獲得</span>
+                        </li>
+                    </ul>
+
+                    <!-- メッセージ -->
+                    <div class="bg-gray-50 p-6 rounded-xl border-l-4 border-yonsei">
+                        <p class="text-gray-600 leading-relaxed text-sm">
+                            「韓国語をただの趣味で終わらせない」を信念に、<br>
+                            語学力だけでなく、韓国社会で通用するための戦略や<br>
+                            マインドセットを発信しています。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Legal -->
+    <footer class="bg-yonsei-dark text-gray-400 py-12 text-xs">
+        <div class="max-w-5xl mx-auto px-4 grid md:grid-cols-2 gap-8">
+            <div>
+                <!-- Site Name Changed in Footer -->
+                <div class="font-bold text-white text-lg mb-4">iRoa韓国語コーチング</div>
+                <p class="mb-4">韓国語を趣味から武器に変える。</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="hover:text-white transition">Instagram</a>
+                    <a href="#" class="hover:text-white transition">YouTube</a>
+                    <a href="#" class="hover:text-white transition">Note</a>
+                </div>
+            </div>
+            <div class="text-right">
+                <a href="#" class="hover:text-white transition block mb-2">特定商取引法に基づく表記</a>
+                <a href="#" class="hover:text-white transition block mb-2">プライバシーポリシー</a>
+                <p class="mt-4">&copy; 2024 iRoa Korean Coaching. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
